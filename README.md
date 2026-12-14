@@ -1,17 +1,33 @@
->**Note**: Please **fork** the current Udacity repository so that you will have a **remote** repository in **your** Github account. Clone the remote repository to your local machine. Later, as a part of the project "Post your Work on Github", you will push your proposed changes to the remote repository in your Github account.
+# US Bikeshare Data Explorer
 
-### Date created
-13-1-2022
+An interactive command-line script that explores bikeshare trips in **Chicago, New York City and Washington**. Built in 2022 for the Udacity Nanodegree *Programming for Data Science with Python*.
 
-### Project Title
-udacity_bikeshare.py
+## What it does
 
-### Description
-Describe what your project is about and what it does
+You pick a city and, if you like, filter by month (January to June), by day of the week, or both. The script then reports:
 
-### Files used
-.csv
+| Section | Statistics |
+|---|---|
+| Popular times | Most common month, day of the week and start hour |
+| Stations | Most common start station, end station and start-to-end trip |
+| Trip duration | Total and average travel time |
+| Users | Counts by user type, and by gender and birth year where the city has them |
 
-### Credits
-I want to thank udacity to give me this big chance to have this challenge
+It can also show the raw trip rows five at a time.
 
+## Run it
+
+Put the three Udacity CSV files (`chicago.csv`, `new_york_city.csv`, `washington.csv`) next to the script. They are not in this repository.
+
+```bash
+pip install pandas numpy
+python bikeshare.py
+```
+
+## Tools
+
+Python · pandas · NumPy
+
+## License
+
+[MIT](LICENSE)
